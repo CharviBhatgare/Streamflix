@@ -1,0 +1,143 @@
+ *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:#fff;
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 40px;
+      background:#141414;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    header h1{
+      color:#e50914;
+      font-size:28px;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#e50914;
+    }
+   /* button */
+.red-button {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+    
+    /* Section */
+    section{
+      padding:40px;
+    }
+
+    section h3{
+      margin-bottom:20px;
+      font-size:24px;
+    }
+
+    /* Cards */
+    .series-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#1c1c1c;
+      border-radius:10px;
+      overflow:hidden;
+      transition:transform 0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+    }
+
+    .card img{
+      width:100%;
+      height:280px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:15px;
+    }
+
+    .card-content h4{
+      font-size:18px;
+      margin-bottom:5px;
+    }
+
+    .card-content p{
+      font-size:13px;
+      color:#ccc;
+    }
+    .card-content:button{
+      padding:10px 25px;
+      border:none;
+      background:#e50914;
+      color:#fff;
+      font-size:16px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+.card-content button:hover{
+      background:#f40612;
+    }
+
+  .sign-in-card {
+    width: 350px;              
+    margin: 50px auto;      
+    padding: 20px;          
+
+    background-color: #FF0000; 
+    border-radius: 8px;     
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    display: flex;
+    flex-direction: column;
+    gap: 15px;              
+    text-align: center;
+    }
+
+
+
+
+    /* Footer */
+    footer{
+      background:#141414;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+      font-size:14px;
+      color:#aaa;
+    }
+
+    @media(max-width:600px){
+       h2{
+        font-size:26px;
+      }
+    }
